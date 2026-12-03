@@ -1,0 +1,5 @@
+===== BILL =====
+mango | 2 | 200.0
+pineapple | 2 | 400.0
+
+Total: 600.0
